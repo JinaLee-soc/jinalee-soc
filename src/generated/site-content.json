@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "site-content.docx",
-    "generated_at": "2026-11-29T21:31:43.305198+00:00"
+    "generated_at": "2026-11-29T21:44:34.690522+00:00"
   },
   "home": {
     "hero": [
@@ -50,7 +50,8 @@
           "The Persistent Influence of Gender Stereotypes in Social Entrepreneurial Financing",
           "Who Deserves Protection? How Naming Potential Beneficiaries Influences COVID-19 Vaccine Intentions",
           "Gender and the Making of Scientific Facts",
-          "Survivorship in Public: Differential Durability and the Conflictual Face of Korean Digital Feminism"
+          "Survivorship in Public: Differential Durability and the Conflictual Face of Korean Digital Feminism",
+          "International Hierarchies and the Recognition of Scientific Expertise"
         ]
       },
       {
@@ -66,8 +67,7 @@
           "Humble Reflections on the Intellectual Process of Developing a Text-based Measure of Humility in Inquiry",
           "Conceptual Divergence Analysis: LLM-Assisted Mapping of a Researcher’s Conceptual Vocabulary against Their Curated Literature",
           "Scaling Agentic Research Workflows: C-MAP and Team Memory",
-          "Divide and Conquer? How Partitioned Audiences Shape the Impact of Domain-Spanning Innovation",
-          "International Hierarchies and the Recognition of Scientific Expertise"
+          "Divide and Conquer? How Partitioned Audiences Shape the Impact of Domain-Spanning Innovation"
         ]
       }
     ]

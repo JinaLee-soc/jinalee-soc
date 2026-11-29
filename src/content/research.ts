@@ -95,6 +95,10 @@ export const researchPrograms: ResearchProgram[] = [
         status: 'Working Paper',
         note: 'Manuscript available.',
       },
+      {
+        citation: 'Gomez*, Charles, Minjae Seo*, Yiwen Zeng*, Jina Lee. "International Hierarchies and the Recognition of Scientific Expertise."',
+        status: 'Working Paper',
+      },
     ],
   },
   {
@@ -119,13 +123,14 @@ export const researchPrograms: ResearchProgram[] = [
       },
       {
         citation:
+          'Lee, Jina, and Corey Abramson. "Scaling Agentic Research Workflows: C-MAP and Team Memory."',
+        status: 'Under Review',
+      },
+      {
+        citation:
           'Paik, Eugene T., Jina Lee, Russell Funk, Erin Leahey. "Divide and Conquer? How Partitioned Audiences Shape the Impact of Domain-Spanning Innovation."',
         status: 'Working Paper',
         note: 'Manuscript available.',
-      },
-      {
-        citation: 'Gomez*, Charles, Minjae Seo*, Yiwen Zeng*, Jina Lee. "International Hierarchies and the Recognition of Scientific Expertise."',
-        status: 'Working Paper',
       },
     ],
   },
