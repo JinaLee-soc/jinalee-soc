@@ -43,7 +43,7 @@ export const researchPrograms: ResearchProgram[] = [
       },
       {
         citation:
-          'Lee, Jina. "The Theory Penalty: Gender and the Selective Recognition of Novelty in Science."',
+          'Lee, Jina. "Selective Recognition: Women’s Disadvantage in Credit for New Theory and Methods."',
         status: 'Revise & Resubmit',
         note: 'Manuscript available.',
       },

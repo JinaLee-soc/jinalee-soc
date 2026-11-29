@@ -114,7 +114,7 @@ PRESERVED_TITLES = {
     "Gendered Returns to Claiming Novelty",
     "International Hierarchies and the Recognition of Scientific Expertise",
     "Claiming Novelty, Claiming Authority: Gender Gaps in Scientific Impact Across Disciplines",
-    "The Theory Penalty: Gender and the Selective Recognition of Novelty in Science",
+    "Selective Recognition: Women’s Disadvantage in Credit for New Theory and Methods",
     "Gender and the Making of Scientific Facts",
     "Beyond Disruption: The Epistemic Role of Scientific Consolidation",
     "What Types of Novelty Are Most Disruptive?",

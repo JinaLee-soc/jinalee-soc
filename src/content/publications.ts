@@ -86,7 +86,7 @@ const fallbackWorksInProgress: Publication[] = [
   },
   {
     authors: 'Lee, Jina.',
-    title: 'The Theory Penalty: Gender Bias in Recognition of Scientific Novelty.',
+    title: 'Selective Recognition: Women’s Disadvantage in Credit for New Theory and Methods.',
     venue: '',
     status: 'Under Review',
     manuscriptAvailable: true,
