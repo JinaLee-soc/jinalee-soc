@@ -209,6 +209,22 @@ export default function Home() {
             {worksInProgress.length > 0 && (
               <div className="pub-subsection">
                 <h3 className="pub-subsection__title">{labels.workInProgress}</h3>
+                {(worksInProgress.some((p) => p.coFirstAuthors) ||
+                  worksInProgress.some((p) => p.graduateStudentCoauthor)) && (
+                  <p
+                    className="pub-item__note"
+                    style={{ marginTop: 'calc(-1 * var(--space-2))', marginBottom: 'var(--space-4)' }}
+                  >
+                    {[
+                      worksInProgress.some((p) => p.coFirstAuthors) ? labels.coFirstAuthors : null,
+                      worksInProgress.some((p) => p.graduateStudentCoauthor)
+                        ? labels.graduateStudentCoauthor
+                        : null,
+                    ]
+                      .filter(Boolean)
+                      .join(' ')}
+                  </p>
+                )}
                 <ul className="pub-list" aria-label={labels.workInProgress}>
                   {worksInProgress.map((pub, i) => (
                     <PublicationItem key={`wip-${i}`} pub={pub} locale={locale} />
