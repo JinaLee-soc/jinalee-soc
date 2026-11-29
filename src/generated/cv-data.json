@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "cv.docx",
-    "generated_at": "2026-11-29T21:12:44.445816+00:00"
+    "generated_at": "2026-11-29T21:30:48.665559+00:00"
   },
   "contact": {
     "email": "jina@illinois.edu",
@@ -120,6 +120,11 @@
         "authors": "Lee, Jina",
         "title": "Selective Recognition: Women’s Disadvantage in Credit for New Theory and Methods",
         "venue": "Social Forces"
+      },
+      {
+        "status": "Under Review",
+        "authors": "Lee, Jina, and Corey Abramson",
+        "title": "Scaling Agentic Research Workflows: C-MAP and Team Memory"
       },
       {
         "status": "Working Paper",
