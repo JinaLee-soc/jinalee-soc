@@ -162,6 +162,22 @@ export default function CV() {
           )}
 
           <CvSection id="publications" label={labels.publications}>
+            {(worksInProgress.some((p) => p.coFirstAuthors) ||
+              worksInProgress.some((p) => p.graduateStudentCoauthor)) && (
+              <p
+                className="pub-item__note"
+                style={{ marginTop: 0, marginBottom: 'var(--space-5)' }}
+              >
+                {[
+                  worksInProgress.some((p) => p.coFirstAuthors) ? labels.coFirstAuthors : null,
+                  worksInProgress.some((p) => p.graduateStudentCoauthor)
+                    ? labels.graduateStudentCoauthor
+                    : null,
+                ]
+                  .filter(Boolean)
+                  .join(' ')}
+              </p>
+            )}
             <h3 className="cv-sub__label">{labels.journalArticles}</h3>
             <ul className="pub-list" aria-label={labels.journalArticles}>
               {journalArticles.map((pub, i) => (
@@ -185,22 +201,6 @@ export default function CV() {
                 <h3 className="cv-sub__label" style={{ marginTop: 'var(--space-8)' }}>
                   {labels.workInProgress}
                 </h3>
-                {(worksInProgress.some((p) => p.coFirstAuthors) ||
-                  worksInProgress.some((p) => p.graduateStudentCoauthor)) && (
-                  <p
-                    className="pub-item__note"
-                    style={{ marginTop: 'calc(-1 * var(--space-2))', marginBottom: 'var(--space-4)' }}
-                  >
-                    {[
-                      worksInProgress.some((p) => p.coFirstAuthors) ? labels.coFirstAuthors : null,
-                      worksInProgress.some((p) => p.graduateStudentCoauthor)
-                        ? labels.graduateStudentCoauthor
-                        : null,
-                    ]
-                      .filter(Boolean)
-                      .join(' ')}
-                  </p>
-                )}
                 <ul className="pub-list" aria-label={labels.workInProgress}>
                   {worksInProgress.map((pub, i) => (
                     <PublicationItem key={i} pub={pub} locale={locale} />
