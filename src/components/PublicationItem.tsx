@@ -97,16 +97,6 @@ export default function PublicationItem({
             </span>
           )}
         </p>
-        {(pub.coFirstAuthors || pub.graduateStudentCoauthor) && (
-          <p className="pub-item__note">
-            {[
-              pub.coFirstAuthors ? labels.coFirstAuthors : null,
-              pub.graduateStudentCoauthor ? labels.graduateStudentCoauthor : null,
-            ]
-              .filter(Boolean)
-              .join(' ')}
-          </p>
-        )}
       </div>
     </li>
   )

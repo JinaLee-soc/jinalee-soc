@@ -58,6 +58,30 @@ export default function Research() {
                   >
                     {labels.relatedWork}
                   </p>
+                  {(() => {
+                    const matched = program.publications.map(
+                      (ref) => matchPublication(ref).publication
+                    )
+                    const hasCoFirst = matched.some((p) => p?.coFirstAuthors)
+                    const hasGrad = matched.some((p) => p?.graduateStudentCoauthor)
+                    if (!hasCoFirst && !hasGrad) return null
+                    return (
+                      <p
+                        className="pub-item__note"
+                        style={{
+                          marginTop: 'calc(-1 * var(--space-1))',
+                          marginBottom: 'var(--space-3)',
+                        }}
+                      >
+                        {[
+                          hasCoFirst ? labels.coFirstAuthors : null,
+                          hasGrad ? labels.graduateStudentCoauthor : null,
+                        ]
+                          .filter(Boolean)
+                          .join(' ')}
+                      </p>
+                    )
+                  })()}
                   <ul className="pub-list">
                     {program.publications.map((reference, i) => {
                       const { publication } = matchPublication(reference)
