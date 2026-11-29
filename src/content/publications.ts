@@ -21,6 +21,7 @@ export interface Publication {
   status: PublicationStatus
   manuscriptAvailable?: boolean
   coFirstAuthors?: boolean
+  graduateStudentCoauthor?: boolean
 }
 
 const fallbackJournalArticles: Publication[] = [
@@ -286,6 +287,7 @@ const generatedWip: Publication[] = generatedWorkInProgress
     status: normalizeStatus(pub.status, 'Working Paper'),
     manuscriptAvailable: pub.manuscript_available,
     coFirstAuthors: pub.co_first_authors,
+    graduateStudentCoauthor: pub.graduate_student_coauthor,
   }))
   .filter((pub) => pub.title && pub.authors)
 

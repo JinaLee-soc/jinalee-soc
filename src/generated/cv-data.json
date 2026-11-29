@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "cv.docx",
-    "generated_at": "2026-11-29T21:30:48.665559+00:00"
+    "generated_at": "2026-11-29T21:51:04.848690+00:00"
   },
   "contact": {
     "email": "jina@illinois.edu",
@@ -138,8 +138,9 @@
       },
       {
         "status": "Working Paper",
-        "authors": "Lee, Jina, Sohee Shin, Ziying Yang",
-        "title": "Gendered Returns to Claiming Novelty"
+        "authors": "Lee, Jina, Sohee Shin†, Ziying Yang†",
+        "title": "Gendered Returns to Claiming Novelty",
+        "graduate_student_coauthor": true
       },
       {
         "status": "Working Paper",
@@ -148,14 +149,16 @@
       },
       {
         "status": "Working Paper",
-        "authors": "Gomez*, Charles, Minjae Seo*, Yiwen Zeng*, Jina Lee",
+        "authors": "Gomez*, Charles, Minjae Seo*, Yiwen Zeng*†, Jina Lee",
         "title": "International Hierarchies and the Recognition of Scientific Expertise",
-        "co_first_authors": true
+        "co_first_authors": true,
+        "graduate_student_coauthor": true
       },
       {
         "status": "Working Paper",
-        "authors": "Ryu, Dahyun, Jina Lee",
-        "title": "Survivorship in Public: Differential Durability and the Conflictual Face of Korean Digital Feminism"
+        "authors": "Ryu†, Dahyun, Jina Lee",
+        "title": "Survivorship in Public: Differential Durability and the Conflictual Face of Korean Digital Feminism",
+        "graduate_student_coauthor": true
       }
     ]
   },

@@ -15,6 +15,7 @@ export interface CvPublication {
   volume_issue_pages?: string
   manuscript_available?: boolean
   co_first_authors?: boolean
+  graduate_student_coauthor?: boolean
 }
 
 export interface CvEmployment {

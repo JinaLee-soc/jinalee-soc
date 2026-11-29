@@ -39,6 +39,7 @@ RR_STATUS_RE = re.compile(
 )
 
 CO_FIRST_AUTHORS_NOTE = '* These authors contributed equally as co-first authors.'
+GRADUATE_STUDENT_COAUTHOR_NOTE = '† Graduate student coauthor.'
 
 
 def normalize_space(text: str) -> str:
@@ -329,6 +330,8 @@ def parse_publication_core(text: str) -> dict[str, str]:
 
 
 def parse_publications(lines: list[str]) -> list[dict[str, str]]:
+    # Subheadings must never become citations or attach to the previous entry.
+    lines = [line for line in lines if line.casefold() not in {"journal articles", "book chapters"}]
     merged = coalesce(lines, lambda line: bool(re.match(r"^(Forthcoming|\d{4})\b", line)))
     records: list[dict[str, str]] = []
 
@@ -388,7 +391,12 @@ def map_work_status(raw: str) -> tuple[str, bool, str | None]:
 
 def parse_work_in_progress(lines: list[str]) -> list[dict[str, object]]:
     co_first_authors = CO_FIRST_AUTHORS_NOTE in lines
-    lines = [line for line in lines if line != CO_FIRST_AUTHORS_NOTE]
+    grad_student_coauthor = GRADUATE_STUDENT_COAUTHOR_NOTE in lines
+    lines = [
+        line
+        for line in lines
+        if line not in (CO_FIRST_AUTHORS_NOTE, GRADUATE_STUDENT_COAUTHOR_NOTE)
+    ]
     items: list[str] = []
     buffer: list[str] = []
 
@@ -425,6 +433,8 @@ def parse_work_in_progress(lines: list[str]) -> list[dict[str, object]]:
             record["manuscript_available"] = True
         if co_first_authors and "*" in str(record["authors"]):
             record["co_first_authors"] = True
+        if grad_student_coauthor and "†" in str(record["authors"]):
+            record["graduate_student_coauthor"] = True
 
         records.append(record)
 
