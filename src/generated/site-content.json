@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "site-content.docx",
-    "generated_at": "2026-11-29T22:04:39.513938+00:00"
+    "generated_at": "2026-11-30T15:31:59.337606+00:00"
   },
   "home": {
     "hero": [
@@ -66,7 +66,7 @@
         "publications": [
           "Humble Reflections on the Intellectual Process of Developing a Text-based Measure of Humility in Inquiry",
           "Conceptual Divergence Analysis: LLM-Assisted Mapping of a Researcher’s Conceptual Vocabulary against Their Curated Literature",
-          "Scaling Agentic Research Workflows: C-MAP and Team Memory",
+          "Scaling Agentic Workflows for Research Teams: C-MAP and Team Memory",
           "Divide and Conquer? How Partitioned Audiences Shape the Impact of Domain-Spanning Innovation"
         ]
       }
