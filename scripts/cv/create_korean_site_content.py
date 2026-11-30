@@ -126,6 +126,7 @@ PRESERVED_TITLES = {
     "Humble Reflections on the Intellectual Process of Developing a Text-based Measure of Humility in Inquiry",
     "Conceptual Divergence Analysis: Mapping a Researcher's Conceptual Vocabulary Against the Literatures They Address",
     "Scaling Agentic Workflows for Research Teams: C-MAP and Team Memory",
+    "Building an AI Agent to Automate Literature Search",
 }
 
 
