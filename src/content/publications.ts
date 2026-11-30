@@ -173,11 +173,12 @@ function isBookChapterRecord(pub: {
   const venue = cleanText(pub.venue).toLowerCase()
 
   return (
+    venue.startsWith('in ') ||
+    venue.includes(' edited by ') ||
     authors.includes('charles lassiter') ||
     title.startsWith(
       'humble reflections on the intellectual process of developing a text-based measure of humility in inquiry'
-    ) ||
-    venue.startsWith('in humble inquiry:')
+    )
   )
 }
 
