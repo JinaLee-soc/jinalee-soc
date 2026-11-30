@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "cv.docx",
-    "generated_at": "2026-11-30T23:34:57.292634+00:00"
+    "generated_at": "2026-11-30T23:51:03.429645+00:00"
   },
   "contact": {
     "email": "jina@illinois.edu",
@@ -56,6 +56,7 @@
       {
         "year": "2026",
         "status": "Published",
+        "category": "journal_article",
         "authors": "Lee, Jina, Zhuofan Li",
         "title": "Conceptual Divergence Analysis: LLM-Assisted Mapping of a Researcher’s Conceptual Vocabulary against Their Curated Literature",
         "venue": "Scientometrics",
@@ -64,6 +65,7 @@
       {
         "year": "2026",
         "status": "Published",
+        "category": "journal_article",
         "authors": "Lee, Jina",
         "title": "Claiming Novelty, Claiming Authority: Gender Gaps in Scientific Impact Across Disciplines",
         "venue": "Gender & Society",
@@ -73,6 +75,7 @@
       {
         "year": "2025",
         "status": "Published",
+        "category": "journal_article",
         "authors": "Lee, Jina",
         "title": "Gendered Pathways to Perpetual Fame: The Selection of Elite Korean Novelists into the Literary Canon",
         "venue": "Poetics",
@@ -82,6 +85,7 @@
       {
         "year": "2023",
         "status": "Published",
+        "category": "journal_article",
         "authors": "Leahey, Erin, Jina Lee, and Russell Funk",
         "title": "What Types of Novelty are Most Disruptive?",
         "venue": "American Sociological Review",
@@ -91,6 +95,7 @@
       {
         "year": "2022",
         "status": "Published",
+        "category": "journal_article",
         "authors": "Lee, Jina, Minjae Seo, and Erin Leahey",
         "title": "Who Deserves Protection? How Naming Potential Beneficiaries Influences COVID-19 Vaccine Intentions",
         "venue": "Socius",
@@ -100,6 +105,7 @@
       {
         "year": "2021",
         "status": "Published",
+        "category": "journal_article",
         "authors": "Zhao, Yi, Jina Lee, and Cheryl Ellenwood",
         "title": "The Persistent Influence of Gender Stereotypes in Social Entrepreneurial Financing",
         "venue": "Journal of Social Entrepreneurship",
@@ -109,6 +115,7 @@
       {
         "year": "Forthcoming",
         "status": "Forthcoming",
+        "category": "book_chapter",
         "authors": "Lassiter, Charles, Sarah Bratt, Erin Leahey, Charlie Gomez, Jina Lee, and Yeaeun Kwon",
         "title": "Humble Reflections on the Intellectual Process of Developing a Text-based Measure of Humility in Inquiry",
         "venue": "In Humble Inquiry: New Perspectives on Intellectual Humility edited by Nathan Ballantyne, Jared Celniker, and Norbert Schwarz. Cambridge University Press"
@@ -116,6 +123,7 @@
       {
         "year": "2026",
         "status": "Published",
+        "category": "other_publication",
         "authors": "Lee, Jina",
         "title": "Building an AI Agent to Automate Literature Search",
         "venue": "In [AI and Me] Generative AI Guidebook for Higher Education Faculty edited by Yukyeong Song, Christopher Kilgore, and Wei Wang. EdTech Books",

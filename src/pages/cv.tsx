@@ -11,6 +11,7 @@ import {
 import {
   bookChapters,
   journalArticles,
+  otherPublications,
   worksInProgress,
 } from '../content/publications'
 import {
@@ -175,6 +176,18 @@ export default function CV() {
                 </h3>
                 <ul className="pub-list" aria-label={labels.bookChapters}>
                   {bookChapters.map((pub, i) => (
+                    <PublicationItem key={i} pub={pub} locale={locale} />
+                  ))}
+                </ul>
+              </>
+            )}
+            {otherPublications.length > 0 && (
+              <>
+                <h3 className="cv-sub__label" style={{ marginTop: 'var(--space-8)' }}>
+                  {labels.otherPublications}
+                </h3>
+                <ul className="pub-list" aria-label={labels.otherPublications}>
+                  {otherPublications.map((pub, i) => (
                     <PublicationItem key={i} pub={pub} locale={locale} />
                   ))}
                 </ul>

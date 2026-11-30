@@ -8,6 +8,7 @@ export interface CvContact {
 export interface CvPublication {
   year?: string
   status?: string
+  category?: string
   authors: string
   title: string
   venue?: string

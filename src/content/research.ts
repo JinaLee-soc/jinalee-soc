@@ -117,12 +117,6 @@ export const researchPrograms: ResearchProgram[] = [
       },
       {
         citation:
-          'Lee, Jina. (2026). "Building an AI Agent to Automate Literature Search." In [AI and Me] Generative AI Guidebook for Higher Education Faculty edited by Yukyeong Song, Christopher Kilgore, and Wei Wang. EdTech Books.',
-        status: 'Published',
-        doi: '10.59668/2847.29064',
-      },
-      {
-        citation:
           'Lee, Jina, Zhuofan Li. "Conceptual Divergence Analysis: LLM-Assisted Mapping of a Researcher’s Conceptual Vocabulary against Their Curated Literature."',
         status: 'Published',
         doi: '10.1007/s11192-026-05883-9',

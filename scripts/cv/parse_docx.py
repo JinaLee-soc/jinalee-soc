@@ -331,41 +331,61 @@ def parse_publication_core(text: str) -> dict[str, str]:
 
 def parse_publications(lines: list[str]) -> list[dict[str, str]]:
     # Subheadings must never become citations or attach to the previous entry.
-    lines = [line for line in lines if line.casefold() not in {"journal articles", "book chapters"}]
-    merged = coalesce(lines, lambda line: bool(re.match(r"^(Forthcoming|\d{4})\b", line)))
-    records: list[dict[str, str]] = []
-
-    for item in merged:
-        status = "Published"
-        year = ""
-        body = item
-
-        if item.startswith("Forthcoming"):
-            status = "Forthcoming"
-            year = "Forthcoming"
-            body = item[len("Forthcoming") :].strip()
+    subheading_map = {
+        "journal articles": "journal_article",
+        "book chapters": "book_chapter",
+        "other publications": "other_publication",
+    }
+    grouped_lines: list[tuple[str, list[str]]] = []
+    current_category = "journal_article"
+    current_bucket: list[str] = []
+    for line in lines:
+        key = line.casefold()
+        if key in subheading_map:
+            if current_bucket:
+                grouped_lines.append((current_category, current_bucket))
+                current_bucket = []
+            current_category = subheading_map[key]
         else:
-            year_match = re.match(r"^(\d{4}(?:\s+\(online\))?)\s+(.+)$", item, flags=re.IGNORECASE)
-            if year_match:
-                year = year_match.group(1)
-                body = year_match.group(2)
+            current_bucket.append(line)
+    if current_bucket:
+        grouped_lines.append((current_category, current_bucket))
 
-        doi, body_without_doi = extract_doi(body)
-        core = parse_publication_core(body_without_doi)
+    records: list[dict[str, str]] = []
+    for category, bucket in grouped_lines:
+        merged = coalesce(bucket, lambda line: bool(re.match(r"^(Forthcoming|\d{4})\b", line)))
+        for item in merged:
+            status = "Published"
+            year = ""
+            body = item
 
-        record: dict[str, str] = {
-            "year": year,
-            "status": status,
-            "authors": core.get("authors", ""),
-            "title": core.get("title", ""),
-            "venue": core.get("venue", ""),
-        }
-        if doi:
-            record["doi"] = doi
-        if core.get("volume_issue_pages"):
-            record["volume_issue_pages"] = core["volume_issue_pages"]
+            if item.startswith("Forthcoming"):
+                status = "Forthcoming"
+                year = "Forthcoming"
+                body = item[len("Forthcoming") :].strip()
+            else:
+                year_match = re.match(r"^(\d{4}(?:\s+\(online\))?)\s+(.+)$", item, flags=re.IGNORECASE)
+                if year_match:
+                    year = year_match.group(1)
+                    body = year_match.group(2)
 
-        records.append(record)
+            doi, body_without_doi = extract_doi(body)
+            core = parse_publication_core(body_without_doi)
+
+            record: dict[str, str] = {
+                "year": year,
+                "status": status,
+                "category": category,
+                "authors": core.get("authors", ""),
+                "title": core.get("title", ""),
+                "venue": core.get("venue", ""),
+            }
+            if doi:
+                record["doi"] = doi
+            if core.get("volume_issue_pages"):
+                record["volume_issue_pages"] = core["volume_issue_pages"]
+
+            records.append(record)
 
     return records
 

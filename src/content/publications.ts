@@ -244,7 +244,11 @@ function normalizeStatus(
 }
 
 const generatedJournalArticles: Publication[] = generatedPublished
-  .filter((pub) => !isGeneratedSectionLabel(pub) && !isBookChapterRecord(pub))
+  .filter(
+    (pub) =>
+      !isGeneratedSectionLabel(pub) &&
+      (pub.category ? pub.category === 'journal_article' : !isBookChapterRecord(pub))
+  )
   .map((pub) => {
     const fallbackStatus: PublicationStatus =
       pub.year?.toLowerCase() === 'forthcoming' ? 'Forthcoming' : 'Published'
@@ -262,7 +266,30 @@ const generatedJournalArticles: Publication[] = generatedPublished
   .filter((pub) => pub.title && pub.authors)
 
 const generatedBookChapters: Publication[] = generatedPublished
-  .filter((pub) => !isGeneratedSectionLabel(pub) && isBookChapterRecord(pub))
+  .filter(
+    (pub) =>
+      !isGeneratedSectionLabel(pub) &&
+      (pub.category ? pub.category === 'book_chapter' : isBookChapterRecord(pub))
+  )
+  .map((pub) => {
+    const fallbackStatus: PublicationStatus =
+      pub.year?.toLowerCase() === 'forthcoming' ? 'Forthcoming' : 'Published'
+    const { venue, volumeIssuePages } = splitBookChapterVenue(pub.venue)
+
+    return {
+      authors: ensureTrailingPeriod(pub.authors),
+      year: pub.year,
+      title: ensureTrailingPeriod(pub.title),
+      venue,
+      volumeIssuePages,
+      doi: pub.doi,
+      status: normalizeStatus(pub.status, fallbackStatus),
+    }
+  })
+  .filter((pub) => pub.title && pub.authors)
+
+const generatedOtherPublications: Publication[] = generatedPublished
+  .filter((pub) => !isGeneratedSectionLabel(pub) && pub.category === 'other_publication')
   .map((pub) => {
     const fallbackStatus: PublicationStatus =
       pub.year?.toLowerCase() === 'forthcoming' ? 'Forthcoming' : 'Published'
@@ -301,6 +328,8 @@ export const bookChapters: Publication[] =
   generatedBookChapters.length > 0
     ? generatedBookChapters
     : fallbackBookChapters
+
+export const otherPublications: Publication[] = generatedOtherPublications
 
 export const worksInProgress: Publication[] =
   generatedWip.length > 0 ? generatedWip : fallbackWorksInProgress
