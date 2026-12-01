@@ -463,9 +463,10 @@ def parse_work_in_progress(lines: list[str]) -> list[dict[str, object]]:
 
 def parse_teaching(lines: list[str]) -> dict[str, object]:
     institutions: list[dict[str, object]] = []
+    award_lines: list[str] = []
     workshop_lines: list[str] = []
     current_institution: dict[str, object] | None = None
-    in_workshops = False
+    subsection: str | None = None
 
     for line in lines:
         lower = line.lower()
@@ -475,11 +476,16 @@ def parse_teaching(lines: list[str]) -> dict[str, object]:
                 "courses": [],
             }
             institutions.append(current_institution)
-            in_workshops = False
+            subsection = None
+            continue
+
+        if lower.startswith("teaching awards") or lower.startswith("teaching honors"):
+            subsection = "awards"
+            current_institution = None
             continue
 
         if lower.startswith("workshops"):
-            in_workshops = True
+            subsection = "workshops"
             current_institution = None
             continue
 
@@ -488,10 +494,12 @@ def parse_teaching(lines: list[str]) -> dict[str, object]:
             is_course_line = True
         elif (
             current_institution is not None
-            and not in_workshops
+            and subsection is None
             and not YEAR_LINE_RE.match(line)
             and not lower.startswith("at the ")
             and not lower.startswith("workshops")
+            and not lower.startswith("teaching awards")
+            and not lower.startswith("teaching honors")
         ):
             # Word bullet formatting is not always preserved in extracted text.
             is_course_line = True
@@ -515,14 +523,20 @@ def parse_teaching(lines: list[str]) -> dict[str, object]:
             current_institution["courses"].append(course)  # type: ignore[index]
             continue
 
-        if in_workshops:
+        if subsection == "awards":
+            award_lines.append(line)
+        elif subsection == "workshops":
             workshop_lines.append(line)
 
+    awards = parse_year_entries(award_lines)
     workshops = parse_year_entries(workshop_lines)
-    return {
+    result: dict[str, object] = {
         "institutions": institutions,
-        "workshops": workshops,
     }
+    if awards:
+        result["awards"] = awards
+    result["workshops"] = workshops
+    return result
 
 
 def parse_grouped_service(lines: list[str]) -> list[dict[str, object]]:

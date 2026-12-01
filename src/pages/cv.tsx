@@ -249,6 +249,13 @@ export default function CV() {
                 ))}
               </div>
             ))}
+            {generatedTeaching.awards &&
+              generatedTeaching.awards.length > 0 && (
+                <div className="cv-group">
+                  <h3 className="cv-group__title">{labels.teachingAwards}</h3>
+                  <DatedList items={generatedTeaching.awards} />
+                </div>
+              )}
             {generatedTeaching.workshops &&
               generatedTeaching.workshops.length > 0 && (
                 <div className="cv-group">

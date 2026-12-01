@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "cv.docx",
-    "generated_at": "2026-12-01T20:50:30.496339+00:00"
+    "generated_at": "2026-12-01T20:58:23.942500+00:00"
   },
   "contact": {
     "email": "jina@illinois.edu",
@@ -252,10 +252,6 @@
   ],
   "honors_and_grants": [
     {
-      "period": "2026",
-      "text": "Facilitating Learning Excellence (FLEX) Award, Technology & Society (Spring 2026), University of Illinois Urbana-Champaign"
-    },
-    {
       "period": "2023 – 2025",
       "text": "Consultant. Sub-grant from Humility in Inquiry: Foundations and New Directions project funded by John Templeton Foundation Project: Developing a Text-based Measure of HI and Examining Contextual Effects (PI: Erin Leahey, Co-PI: Sarah Bratt, Co-PI: Charles Gomez)"
     },
@@ -331,6 +327,12 @@
             "offering": "Online, Summer 2020"
           }
         ]
+      }
+    ],
+    "awards": [
+      {
+        "period": "2026",
+        "text": "Facilitating Learning Excellence (FLEX) Award, Technology & Society (Spring 2026), University of Illinois Urbana-Champaign"
       }
     ],
     "workshops": [

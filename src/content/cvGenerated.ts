@@ -50,6 +50,7 @@ export interface CvTeachingInstitution {
 
 export interface CvTeaching {
   institutions?: CvTeachingInstitution[]
+  awards?: CvDatedItem[]
   workshops?: CvDatedItem[]
 }
 
