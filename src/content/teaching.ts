@@ -21,28 +21,28 @@ export const teachingPhilosophy = `I believe in the transformative power of inte
 export const courses: Course[] = [
   {
     title: 'Intro to Social Statistics',
-    institution: 'University of Illinois at Urbana-Champaign',
+    institution: 'University of Illinois Urbana-Champaign',
     description:
       'A survey of fundamental statistical concepts and their application in social research, with emphasis on both conceptual understanding and practical analysis skills.',
     syllabusUrl: undefined,
   },
   {
     title: 'Sociology of Culture',
-    institution: 'University of Illinois at Urbana-Champaign',
+    institution: 'University of Illinois Urbana-Champaign',
     description:
       'Key frameworks in the sociology of culture, including cultural industries, taste, status, and the boundary between popular and high culture. Students analyze everyday cultural objects through a sociological lens.',
     syllabusUrl: undefined,
   },
   {
     title: 'Sociology of Gender',
-    institution: 'University of Illinois at Urbana-Champaign',
+    institution: 'University of Illinois Urbana-Champaign',
     description:
       'How gender shapes experience across education, work, family, and relationships, and how it intersects with other dimensions of social inequality.',
     syllabusUrl: undefined,
   },
   {
     title: 'Technology & Society',
-    institution: 'University of Illinois at Urbana-Champaign',
+    institution: 'University of Illinois Urbana-Champaign',
     description:
       'How science and technology shape social life, and how social forces shape science and technology in return. Topics include recognition, inequality, AI governance, and algorithmic systems.',
     syllabusUrl: undefined,

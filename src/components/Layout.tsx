@@ -86,7 +86,7 @@ export default function Layout({
               jobTitle: 'Assistant Professor of Sociology',
               affiliation: {
                 '@type': 'Organization',
-                name: 'University of Illinois at Urbana-Champaign',
+                name: 'University of Illinois Urbana-Champaign',
               },
               url: site.url,
               image: `${site.url}/headshot.png`,

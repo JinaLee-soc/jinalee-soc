@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "cv.docx",
-    "generated_at": "2026-11-30T23:51:03.429645+00:00"
+    "generated_at": "2026-12-01T20:50:30.496339+00:00"
   },
   "contact": {
     "email": "jina@illinois.edu",
@@ -11,7 +11,7 @@
     {
       "period": "2024 – Current",
       "title": "Assistant Professor, Department of Sociology",
-      "institution": "University of Illinois at Urbana-Champaign"
+      "institution": "University of Illinois Urbana-Champaign"
     },
     {
       "period": "2024 – Current",
@@ -21,7 +21,7 @@
     {
       "period": "2026 – Current",
       "title": "Affiliated Faculty, The Center for the Study of Global Gender Equity",
-      "institution": "University of Illinois at Urbana-Champaign"
+      "institution": "University of Illinois Urbana-Champaign"
     }
   ],
   "education": [
@@ -252,6 +252,10 @@
   ],
   "honors_and_grants": [
     {
+      "period": "2026",
+      "text": "Facilitating Learning Excellence (FLEX) Award, Technology & Society (Spring 2026), University of Illinois Urbana-Champaign"
+    },
+    {
       "period": "2023 – 2025",
       "text": "Consultant. Sub-grant from Humility in Inquiry: Foundations and New Directions project funded by John Templeton Foundation Project: Developing a Text-based Measure of HI and Examining Contextual Effects (PI: Erin Leahey, Co-PI: Sarah Bratt, Co-PI: Charles Gomez)"
     },
@@ -291,7 +295,7 @@
   "teaching": {
     "institutions": [
       {
-        "institution": "University of Illinois at Urbana-Champaign",
+        "institution": "University of Illinois Urbana-Champaign",
         "courses": [
           {
             "title": "Technology & Society",
@@ -377,7 +381,7 @@
       ]
     },
     {
-      "group": "Service to the University of Illinois at Urbana-Champaign",
+      "group": "Service to the University of Illinois Urbana-Champaign",
       "items": [
         {
           "period": "2026 – 2027",

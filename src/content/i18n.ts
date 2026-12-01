@@ -20,7 +20,7 @@ export const localeText = {
     activitiesFor: 'Activities for',
     cvTitle: 'Curriculum Vitae',
     cvDescription:
-      'Curriculum vitae of Jina Lee, Assistant Professor of Sociology at the University of Illinois at Urbana-Champaign.',
+      'Curriculum vitae of Jina Lee, Assistant Professor of Sociology at the University of Illinois Urbana-Champaign.',
     cvDownload: 'Download CV (PDF)',
     cvOpenPdf: 'Open PDF in New Tab',
     lastUpdated: 'Last updated',
@@ -55,7 +55,7 @@ export const localeText = {
     openMenu: 'Open navigation menu',
     closeMenu: 'Close navigation menu',
     homeDescription:
-      'Assistant Professor of Sociology at the University of Illinois at Urbana-Champaign. Research on how contributions are recognized as novel, authoritative, and credible across scientific and cultural fields.',
+      'Assistant Professor of Sociology at the University of Illinois Urbana-Champaign. Research on how contributions are recognized as novel, authoritative, and credible across scientific and cultural fields.',
     profileTitle: 'Assistant Professor of Sociology',
     positioningStatement:
       'I study how evaluation systems reproduce gender inequality in science and in cultural fields.',
