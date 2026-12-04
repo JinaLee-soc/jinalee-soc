@@ -124,7 +124,7 @@ export const researchPrograms: ResearchProgram[] = [
       {
         citation:
           'Lee, Jina, and Corey Abramson. "Scaling Agentic Workflows for Research Teams: C-MAP and Team Memory."',
-        status: 'Under Review',
+        status: 'Working Paper',
       },
       {
         citation:
