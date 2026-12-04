@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "cv.docx",
-    "generated_at": "2026-12-04T17:53:59.913396+00:00"
+    "generated_at": "2026-12-04T17:57:32.284822+00:00"
   },
   "contact": {
     "email": "jina@illinois.edu",
@@ -160,15 +160,15 @@
       },
       {
         "status": "Working Paper",
-        "authors": "Paik, Eugene T., Jina Lee, Russell Funk, Erin Leahey",
-        "title": "Divide and Conquer? How Partitioned Audiences Shape the Impact of Domain-Spanning Innovation"
-      },
-      {
-        "status": "Working Paper",
         "authors": "Gomez*, Charles, Minjae Seo*, Yiwen Zeng*†, Jina Lee",
         "title": "International Hierarchies and the Recognition of Scientific Expertise",
         "co_first_authors": true,
         "graduate_student_coauthor": true
+      },
+      {
+        "status": "Working Paper",
+        "authors": "Paik, Eugene T., Jina Lee, Russell Funk, Erin Leahey",
+        "title": "Divide and Conquer? How Partitioned Audiences Shape the Impact of Domain-Spanning Innovation"
       },
       {
         "status": "Working Paper",
