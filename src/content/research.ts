@@ -123,14 +123,14 @@ export const researchPrograms: ResearchProgram[] = [
       },
       {
         citation:
-          'Lee, Jina, and Corey Abramson. "Scaling Agentic Workflows for Research Teams: C-MAP and Team Memory."',
-        status: 'Working Paper',
-      },
-      {
-        citation:
           'Paik, Eugene T., Jina Lee, Russell Funk, Erin Leahey. "Divide and Conquer? How Partitioned Audiences Shape the Impact of Domain-Spanning Innovation."',
         status: 'Working Paper',
         note: 'Manuscript available.',
+      },
+      {
+        citation:
+          'Lee, Jina, and Corey Abramson. "Scaling Agentic Workflows for Research Teams: C-MAP and Team Memory."',
+        status: 'Working Paper',
       },
     ],
   },
