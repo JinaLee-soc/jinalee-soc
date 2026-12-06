@@ -86,7 +86,7 @@ export const researchPrograms: ResearchProgram[] = [
       },
       {
         citation:
-          'Lee, Jina. "Gender and the Making of Scientific Facts."',
+          'Lee, Jina. "Qualified Recognition: Gender and the Making of Scientific Facts."',
         status: 'Working Paper',
       },
       {

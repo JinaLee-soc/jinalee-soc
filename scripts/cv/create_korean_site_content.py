@@ -115,7 +115,7 @@ PRESERVED_TITLES = {
     "International Hierarchies and the Recognition of Scientific Expertise",
     "Claiming Novelty, Claiming Authority: Gender Gaps in Scientific Impact Across Disciplines",
     "Selective Recognition: Women’s Disadvantage in Credit for New Theory and Methods",
-    "Gender and the Making of Scientific Facts",
+    "Qualified Recognition: Gender and the Making of Scientific Facts",
     "Beyond Disruption: The Epistemic Role of Scientific Consolidation",
     "What Types of Novelty Are Most Disruptive?",
     "Gendered Pathways to Perpetual Fame: The Selection of Elite Korean Novelists into the Literary Canon",
@@ -174,6 +174,11 @@ def create_korean_document(
     auto_translations_path: Path,
     model: str,
 ) -> None:
+    # Once edited locally, the Korean Word file is an independent source.
+    # Do not replace the user's edits with cached or newly generated translations.
+    if output_path.exists() and 'site-content:manual-korean' in Document(output_path).core_properties.keywords:
+        print(f"Preserved manually edited Korean source: {output_path}")
+        return
     document = Document(input_path)
     auto_translations = load_auto_translations(auto_translations_path)
     new_paragraphs: list[str] = []
